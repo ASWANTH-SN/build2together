@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welfare Schemes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Welfare Eligibility Checker</div>
+</header>
+
+<div class="page">
+
+    <div class="form-container">
+        <br>
+        <label><b>Employment Type</b></label>
+        <select id="employment">
+        <option value="daily_wage">Daily Wage Worker</option>
+        <option value="self_employed">Street Vendor</option>
+        <option value="business">Small Business</option>
+        </select>
+
+        <br><br>
+
+        <label><b>Area Type</b></label>
+        <select id="locationType">
+        <option value="rural">Rural</option>
+        <option value="urban">Urban</option>
+        </select>
+
+
+        <h2>Check Your Eligibility</h2>
+
+        <label><b>Annual Income (₹)</b></label>
+        <input type="number" id="incomeInput" placeholder="Enter yearly income">
+
+        <label><b>Income Range</b></label>
+        <input type="range" id="incomeRange" min="0" max="500000" step="10000">
+        <p>Selected Income: ₹<span id="rangeValue">0</span></p>
+
+        <button class="btn primary" onclick="checkSchemes()">Find Schemes</button>
+
+    </div>
+
+    <br><br>
+
+    <section id="schemeResults" class="features"></section>
+    
+
+</div>
+
+<footer><p>© CEI</p></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
